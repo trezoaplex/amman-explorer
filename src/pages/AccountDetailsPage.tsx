@@ -1,5 +1,5 @@
 import React from "react";
-import { PublicKey } from "@solana/web3.js";
+import { PublicKey } from "@trezoa/web3.js";
 import { CacheEntry, FetchStatus } from "providers/cache";
 import {
   useFetchAccountInfo,
@@ -36,10 +36,10 @@ import { TransactionHistoryCard } from "components/account/history/TransactionHi
 import { TokenTransfersCard } from "components/account/history/TokenTransfersCard";
 import { TokenInstructionsCard } from "components/account/history/TokenInstructionsCard";
 import { RewardsCard } from "components/account/RewardsCard";
-import { MetaplexMetadataCard } from "components/account/MetaplexMetadataCard";
-import { NFTHeader } from "components/account/MetaplexNFTHeader";
+import { TrezoaplexMetadataCard } from "components/account/TrezoaplexMetadataCard";
+import { NFTHeader } from "components/account/TrezoaplexNFTHeader";
 import { DomainsCard } from "components/account/DomainsCard";
-import isMetaplexNFT from "providers/accounts/utils/isMetaplexNFT";
+import isTrezoaplexNFT from "providers/accounts/utils/isTrezoaplexNFT";
 import { useResolvedAccountStates } from "../amman";
 import { ResolvedAccountInfosCard } from "../amman/ResolvedAccountInfosCard";
 import { ResolvedAccountStates } from "../amman/AccountStatesResolver";
@@ -47,7 +47,7 @@ import { ResolvedAccountStates } from "../amman/AccountStatesResolver";
 const IDENTICON_WIDTH = 64;
 
 const TABS_LOOKUP: { [id: string]: Tab[] } = {
-  "spl-token:mint": [
+  "tpl-token:mint": [
     {
       slug: "transfers",
       title: "Transfers",
@@ -64,7 +64,7 @@ const TABS_LOOKUP: { [id: string]: Tab[] } = {
       path: "/largest",
     },
   ],
-  "spl-token:mint:metaplexNFT": [
+  "tpl-token:mint:trezoaplexNFT": [
     {
       slug: "metadata",
       title: "Metadata",
@@ -114,7 +114,7 @@ const TABS_LOOKUP: { [id: string]: Tab[] } = {
 };
 
 const TOKEN_TABS_HIDDEN = [
-  "spl-token:mint",
+  "tpl-token:mint",
   "config",
   "vote",
   "sysvar",
@@ -167,9 +167,9 @@ export function AccountHeader({
   const mintInfo = useMintAccountInfo(address);
   const account = info?.data;
   const data = account?.details?.data;
-  const isToken = data?.program === "spl-token" && data?.parsed.type === "mint";
+  const isToken = data?.program === "tpl-token" && data?.parsed.type === "mint";
 
-  if (isMetaplexNFT(data, mintInfo)) {
+  if (isTrezoaplexNFT(data, mintInfo)) {
     return (
       <NFTHeader
         nftData={(data as TokenProgramData).nftData!}
@@ -261,7 +261,7 @@ function DetailsSections({
       {flaggedAccounts.has(address) && (
         <div className="alert alert-danger alert-scam" role="alert">
           Warning! This account has been flagged by the community as a scam
-          account. Please be cautious sending SOL to this account.
+          account. Please be cautious sending TRZ to this account.
         </div>
       )}
       {<InfoSection account={account} />}
@@ -297,7 +297,7 @@ function InfoSection({ account }: { account: Account }) {
         stakeAccountType={data.parsed.type}
       />
     );
-  } else if (data && data.program === "spl-token") {
+  } else if (data && data.program === "tpl-token") {
     return <TokenAccountSection account={account} tokenAccount={data.parsed} />;
   } else if (data && data.program === "nonce") {
     return <NonceAccountSection account={account} nonceAccount={data.parsed} />;
@@ -402,7 +402,7 @@ function MoreSection({
           <BlockhashesCard blockhashes={data.parsed.info} />
         )}
       {tab === "metadata" && (
-        <MetaplexMetadataCard
+        <TrezoaplexMetadataCard
           nftData={(account.details?.data as TokenProgramData).nftData!}
         />
       )}
@@ -452,13 +452,13 @@ function getTabs(
     tabs.push(...TABS_LOOKUP[programTypeKey]);
   }
 
-  // Add the key for Metaplex NFTs
+  // Add the key for Trezoaplex NFTs
   if (
     data &&
-    programTypeKey === "spl-token:mint" &&
+    programTypeKey === "tpl-token:mint" &&
     (data as TokenProgramData).nftData
   ) {
-    tabs.push(...TABS_LOOKUP[`${programTypeKey}:metaplexNFT`]);
+    tabs.push(...TABS_LOOKUP[`${programTypeKey}:trezoaplexNFT`]);
   }
 
   if (

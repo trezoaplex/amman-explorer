@@ -1,4 +1,4 @@
-import { AmmanVersion } from "@metaplex-foundation/amman-client";
+import { AmmanVersion } from "@trezoaplex-foundation/amman-client";
 import EventEmitter from "eventemitter3";
 import { AmmanClient } from "./amman-client";
 

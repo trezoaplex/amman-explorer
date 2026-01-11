@@ -12,7 +12,7 @@ import {
   TransactionSignature,
   SystemProgram,
   SystemInstruction,
-} from "@solana/web3.js";
+} from "@trezoa/web3.js";
 import { SolBalance } from "utils";
 import { ErrorCard } from "components/common/ErrorCard";
 import { LoadingCard } from "components/common/LoadingCard";
@@ -303,7 +303,7 @@ function StatusCard({
 
         {fee && (
           <tr>
-            <td>Fee (SOL)</td>
+            <td>Fee (TRZ)</td>
             <td className="text-lg-end">
               <SolBalance lamports={fee} />
             </td>
@@ -416,8 +416,8 @@ function AccountsCard({ signature }: SignatureProps) {
             <tr>
               <th className="text-muted">#</th>
               <th className="text-muted">Address</th>
-              <th className="text-muted">Change (SOL)</th>
-              <th className="text-muted">Post Balance (SOL)</th>
+              <th className="text-muted">Change (TRZ)</th>
+              <th className="text-muted">Post Balance (TRZ)</th>
               <th className="text-muted">Details</th>
             </tr>
           </thead>

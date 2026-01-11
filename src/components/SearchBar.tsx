@@ -13,10 +13,10 @@ import {
 } from "utils/tx";
 import { Cluster, useCluster } from "providers/cluster";
 import { useTokenRegistry } from "providers/mints/token-registry";
-import { TokenInfoMap } from "@solana/spl-token-registry";
+import { TokenInfoMap } from "@trezoa/tpl-token-registry";
 import { TransactionsMonitorView } from "../amman/components";
 import { useCustomAddressLabels } from "../amman";
-import { identifySolanaAddress } from "@metaplex-foundation/amman-client";
+import { identifyTrezoaAddress } from "@trezoaplex-foundation/amman-client";
 
 export function SearchBar() {
   const [search, setSearch] = React.useState("");
@@ -216,7 +216,7 @@ function buildLabeledAddressOptions(
   }[] = [];
   for (const [address, label] of addressLabels.entries()) {
     if (label.toLowerCase().includes(search.toLowerCase())) {
-      const addr = identifySolanaAddress(address);
+      const addr = identifyTrezoaAddress(address);
       if (addr != null) {
         const pathPrefix = addr.type === "signature" ? "/tx/" : "/address/";
         matchedAddresses.push({

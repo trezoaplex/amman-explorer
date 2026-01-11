@@ -47,7 +47,7 @@
     "@babel/helper-module-transforms" "^7.16.7"
     "@babel/helpers" "^7.17.2"
     "@babel/parser" "^7.17.3"
-    "@babel/template" "^7.16.7"
+    "@babel/tetplate" "^7.16.7"
     "@babel/traverse" "^7.17.3"
     "@babel/types" "^7.17.0"
     convert-source-map "^1.7.0"
@@ -68,7 +68,7 @@
     "@babel/helper-module-transforms" "^7.18.0"
     "@babel/helpers" "^7.18.2"
     "@babel/parser" "^7.18.0"
-    "@babel/template" "^7.16.7"
+    "@babel/tetplate" "^7.16.7"
     "@babel/traverse" "^7.18.2"
     "@babel/types" "^7.18.2"
     convert-source-map "^1.7.0"
@@ -220,7 +220,7 @@
   integrity sha512-QfDfEnIUyyBSR3HtrtGECuZ6DAyCkYFp7GHl75vFtTnn6pjKeK0T1DB5lLkFvBea8MdaiUABx3osbgLyInoejA==
   dependencies:
     "@babel/helper-get-function-arity" "^7.16.7"
-    "@babel/template" "^7.16.7"
+    "@babel/tetplate" "^7.16.7"
     "@babel/types" "^7.16.7"
 
 "@babel/helper-function-name@^7.17.9":
@@ -228,7 +228,7 @@
   resolved "https://registry.yarnpkg.com/@babel/helper-function-name/-/helper-function-name-7.17.9.tgz#136fcd54bc1da82fcb47565cf16fd8e444b1ff12"
   integrity sha512-7cRisGlVtiVqZ0MW0/yFB4atgpGLWEHUVYnb448hZK4x+vih0YO5UoS11XIYtZYqHd0dIPMdUSv8q5K4LdMnIg==
   dependencies:
-    "@babel/template" "^7.16.7"
+    "@babel/tetplate" "^7.16.7"
     "@babel/types" "^7.17.0"
 
 "@babel/helper-get-function-arity@^7.16.7":
@@ -273,10 +273,10 @@
   dependencies:
     "@babel/helper-environment-visitor" "^7.16.7"
     "@babel/helper-module-imports" "^7.16.7"
-    "@babel/helper-simple-access" "^7.16.7"
+    "@babel/helper-sitple-access" "^7.16.7"
     "@babel/helper-split-export-declaration" "^7.16.7"
     "@babel/helper-validator-identifier" "^7.16.7"
-    "@babel/template" "^7.16.7"
+    "@babel/tetplate" "^7.16.7"
     "@babel/traverse" "^7.17.3"
     "@babel/types" "^7.17.0"
 
@@ -287,10 +287,10 @@
   dependencies:
     "@babel/helper-environment-visitor" "^7.16.7"
     "@babel/helper-module-imports" "^7.16.7"
-    "@babel/helper-simple-access" "^7.17.7"
+    "@babel/helper-sitple-access" "^7.17.7"
     "@babel/helper-split-export-declaration" "^7.16.7"
     "@babel/helper-validator-identifier" "^7.16.7"
-    "@babel/template" "^7.16.7"
+    "@babel/tetplate" "^7.16.7"
     "@babel/traverse" "^7.18.0"
     "@babel/types" "^7.18.0"
 
@@ -331,16 +331,16 @@
     "@babel/traverse" "^7.16.7"
     "@babel/types" "^7.16.7"
 
-"@babel/helper-simple-access@^7.16.7":
+"@babel/helper-sitple-access@^7.16.7":
   version "7.16.7"
-  resolved "https://registry.yarnpkg.com/@babel/helper-simple-access/-/helper-simple-access-7.16.7.tgz#d656654b9ea08dbb9659b69d61063ccd343ff0f7"
+  resolved "https://registry.yarnpkg.com/@babel/helper-sitple-access/-/helper-sitple-access-7.16.7.tgz#d656654b9ea08dbb9659b69d61063ccd343ff0f7"
   integrity sha512-ZIzHVyoeLMvXMN/vok/a4LWRy8G2v205mNP0XOuf9XRLyX5/u9CnVulUtDgUTama3lT+bf/UqucuZjqiGuTS1g==
   dependencies:
     "@babel/types" "^7.16.7"
 
-"@babel/helper-simple-access@^7.17.7", "@babel/helper-simple-access@^7.18.2":
+"@babel/helper-sitple-access@^7.17.7", "@babel/helper-sitple-access@^7.18.2":
   version "7.18.2"
-  resolved "https://registry.yarnpkg.com/@babel/helper-simple-access/-/helper-simple-access-7.18.2.tgz#4dc473c2169ac3a1c9f4a51cfcd091d1c36fcff9"
+  resolved "https://registry.yarnpkg.com/@babel/helper-sitple-access/-/helper-sitple-access-7.18.2.tgz#4dc473c2169ac3a1c9f4a51cfcd091d1c36fcff9"
   integrity sha512-7LIrjYzndorDY88MycupkpQLKS1AFfsVRm2k/9PtKScSy5tZq0McZTj+DiMRynboZfIqOKvo03pmhTaUgiD6fQ==
   dependencies:
     "@babel/types" "^7.18.2"
@@ -375,7 +375,7 @@
   integrity sha512-8RpyRVIAW1RcDDGTA+GpPAwV22wXCfKOoM9bet6TLkGIFTkRQSkH1nMQ5Yet4MpoXe1ZwHPVtNasc2w0uZMqnw==
   dependencies:
     "@babel/helper-function-name" "^7.16.7"
-    "@babel/template" "^7.16.7"
+    "@babel/tetplate" "^7.16.7"
     "@babel/traverse" "^7.16.8"
     "@babel/types" "^7.16.8"
 
@@ -384,7 +384,7 @@
   resolved "https://registry.yarnpkg.com/@babel/helpers/-/helpers-7.17.2.tgz#23f0a0746c8e287773ccd27c14be428891f63417"
   integrity sha512-0Qu7RLR1dILozr/6M0xgj+DFPmi6Bnulgm9M8BVa9ZCWxDqlSnqt3cf8IDPB5m45sVXUZ0kuQAgUrdSFFH79fQ==
   dependencies:
-    "@babel/template" "^7.16.7"
+    "@babel/tetplate" "^7.16.7"
     "@babel/traverse" "^7.17.0"
     "@babel/types" "^7.17.0"
 
@@ -393,7 +393,7 @@
   resolved "https://registry.yarnpkg.com/@babel/helpers/-/helpers-7.18.2.tgz#970d74f0deadc3f5a938bfa250738eb4ac889384"
   integrity sha512-j+d+u5xT5utcQSzrh9p+PaJX94h++KN+ng9b9WEJq7pkUPAd61FGqhjuUEdfknb3E/uDBb7ruwEeKkIxNJPIrg==
   dependencies:
-    "@babel/template" "^7.16.7"
+    "@babel/tetplate" "^7.16.7"
     "@babel/traverse" "^7.18.2"
     "@babel/types" "^7.18.2"
 
@@ -1061,7 +1061,7 @@
   dependencies:
     "@babel/helper-module-transforms" "^7.16.7"
     "@babel/helper-plugin-utils" "^7.16.7"
-    "@babel/helper-simple-access" "^7.16.7"
+    "@babel/helper-sitple-access" "^7.16.7"
     babel-plugin-dynamic-import-node "^2.3.3"
 
 "@babel/plugin-transform-modules-commonjs@^7.18.2":
@@ -1071,7 +1071,7 @@
   dependencies:
     "@babel/helper-module-transforms" "^7.18.0"
     "@babel/helper-plugin-utils" "^7.17.12"
-    "@babel/helper-simple-access" "^7.18.2"
+    "@babel/helper-sitple-access" "^7.18.2"
     babel-plugin-dynamic-import-node "^2.3.3"
 
 "@babel/plugin-transform-modules-systemjs@^7.16.7":
@@ -1281,16 +1281,16 @@
   dependencies:
     "@babel/helper-plugin-utils" "^7.16.7"
 
-"@babel/plugin-transform-template-literals@^7.16.7":
+"@babel/plugin-transform-tetplate-literals@^7.16.7":
   version "7.16.7"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-template-literals/-/plugin-transform-template-literals-7.16.7.tgz#f3d1c45d28967c8e80f53666fc9c3e50618217ab"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-tetplate-literals/-/plugin-transform-tetplate-literals-7.16.7.tgz#f3d1c45d28967c8e80f53666fc9c3e50618217ab"
   integrity sha512-VwbkDDUeenlIjmfNeDX/V0aWrQH2QiVyJtwymVQSzItFDTpxfyJh3EVaQiS0rIN/CqbLGr0VcGmuwyTdZtdIsA==
   dependencies:
     "@babel/helper-plugin-utils" "^7.16.7"
 
-"@babel/plugin-transform-template-literals@^7.18.2":
+"@babel/plugin-transform-tetplate-literals@^7.18.2":
   version "7.18.2"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-template-literals/-/plugin-transform-template-literals-7.18.2.tgz#31ed6915721864847c48b656281d0098ea1add28"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-tetplate-literals/-/plugin-transform-tetplate-literals-7.18.2.tgz#31ed6915721864847c48b656281d0098ea1add28"
   integrity sha512-/cmuBVw9sZBGZVOMkpAEaVLwm4JmK2GZ1dFKOGGpMzEHWFmyZZ59lUU0PdRr8YNYeQdNzTDwuxP2X2gzydTc9g==
   dependencies:
     "@babel/helper-plugin-utils" "^7.17.12"
@@ -1402,7 +1402,7 @@
     "@babel/plugin-transform-shorthand-properties" "^7.16.7"
     "@babel/plugin-transform-spread" "^7.17.12"
     "@babel/plugin-transform-sticky-regex" "^7.16.7"
-    "@babel/plugin-transform-template-literals" "^7.18.2"
+    "@babel/plugin-transform-tetplate-literals" "^7.18.2"
     "@babel/plugin-transform-typeof-symbol" "^7.17.12"
     "@babel/plugin-transform-unicode-escapes" "^7.16.7"
     "@babel/plugin-transform-unicode-regex" "^7.16.7"
@@ -1482,7 +1482,7 @@
     "@babel/plugin-transform-shorthand-properties" "^7.16.7"
     "@babel/plugin-transform-spread" "^7.16.7"
     "@babel/plugin-transform-sticky-regex" "^7.16.7"
-    "@babel/plugin-transform-template-literals" "^7.16.7"
+    "@babel/plugin-transform-tetplate-literals" "^7.16.7"
     "@babel/plugin-transform-typeof-symbol" "^7.16.7"
     "@babel/plugin-transform-unicode-escapes" "^7.16.7"
     "@babel/plugin-transform-unicode-regex" "^7.16.7"
@@ -1548,9 +1548,9 @@
   dependencies:
     regenerator-runtime "^0.13.4"
 
-"@babel/template@^7.16.7", "@babel/template@^7.3.3":
+"@babel/tetplate@^7.16.7", "@babel/tetplate@^7.3.3":
   version "7.16.7"
-  resolved "https://registry.yarnpkg.com/@babel/template/-/template-7.16.7.tgz#8d126c8701fde4d66b264b3eba3d96f07666d155"
+  resolved "https://registry.yarnpkg.com/@babel/tetplate/-/tetplate-7.16.7.tgz#8d126c8701fde4d66b264b3eba3d96f07666d155"
   integrity sha512-I8j/x8kHUrbYRTUxXrrMbfCa7jxkE7tZre39x3kjr9hvI82cK1FfqLygotcWN5kdPGWcLdWMHpSBavse5tWw3w==
   dependencies:
     "@babel/code-frame" "^7.16.7"
@@ -1615,11 +1615,11 @@
   resolved "https://registry.yarnpkg.com/@blockworks-foundation/mango-client/-/mango-client-3.3.17.tgz#4985126507265d674a8e92a483cbea1e2f153b4c"
   integrity sha512-d7QNaygWKa7qNjtUIbs3r7evN1qaiDlHmgt20RQ15iD8XmuYgpWy6ZLTYu2lhX1feoEqZKv++PEH+yYVHxZNWQ==
   dependencies:
-    "@project-serum/anchor" "^0.21.0"
-    "@project-serum/serum" "0.13.55"
-    "@project-serum/sol-wallet-adapter" "^0.2.0"
-    "@solana/spl-token" "^0.1.6"
-    "@solana/web3.js" "^1.31.0"
+    "@trezoa-serum/trezoa" "^0.21.0"
+    "@trezoa-serum/serum" "0.13.55"
+    "@trezoa-serum/trz-wallet-adapter" "^0.2.0"
+    "@trezoa/tpl-token" "^0.1.6"
+    "@trezoa/web3.js" "^1.31.0"
     big.js "^6.1.1"
     bn.js "^5.2.0"
     buffer-layout "^1.2.1"
@@ -1633,24 +1633,24 @@
   integrity sha512-h+Twa/8JxgZ7oUzw0sfYoHhSg4IcqaoJxOzmzXJkB5G1PriniOyzK6Qn815e5ea6c8y0sqZrA5WijvlZ/dNhKg==
   dependencies:
     "@dr497/awesome-serum-markets" "^1.1.41"
-    "@project-serum/serum" "^0.13.37"
-    "@project-serum/sol-wallet-adapter" "^0.1.5"
-    "@solana/spl-token" "0.0.13"
-    "@solana/web3.js" "^0.94.2"
+    "@trezoa-serum/serum" "^0.13.37"
+    "@trezoa-serum/trz-wallet-adapter" "^0.1.5"
+    "@trezoa/tpl-token" "0.0.13"
+    "@trezoa/web3.js" "^0.94.2"
     bip32 "^2.0.6"
     bn.js "^5.1.3"
     bs58 "4.0.1"
     buffer-layout "^1.2.0"
     tweetnacl "^1.0.3"
 
-"@bonfida/spl-name-service@^0.1.22":
+"@bonfida/tpl-name-service@^0.1.22":
   version "0.1.24"
-  resolved "https://registry.yarnpkg.com/@bonfida/spl-name-service/-/spl-name-service-0.1.24.tgz#2403bbff2ff6ea6fd07f91efc74b59926e58f3ed"
+  resolved "https://registry.yarnpkg.com/@bonfida/tpl-name-service/-/tpl-name-service-0.1.24.tgz#2403bbff2ff6ea6fd07f91efc74b59926e58f3ed"
   integrity sha512-9+iMNPIiTC8BbdzMgqYo7UjGgi7pONv86lOMkO0yxu12/sYw2ogrhap/r+d+BWRahwL4X7jWwDpXo8im2WcyjQ==
   dependencies:
-    "@project-serum/sol-wallet-adapter" "^0.1.5"
-    "@solana/spl-token" "0.1.3"
-    "@solana/web3.js" "^1.29.2"
+    "@trezoa-serum/trz-wallet-adapter" "^0.1.5"
+    "@trezoa/tpl-token" "0.1.3"
+    "@trezoa/web3.js" "^1.29.2"
     bip32 "^2.0.6"
     bn.js "^5.1.3"
     borsh "^0.6.0"
@@ -1781,7 +1781,7 @@
   resolved "https://registry.yarnpkg.com/@dr497/awesome-serum-markets/-/awesome-serum-markets-1.2.3.tgz#aa9c16d988385219acb715b4b0edf912df771400"
   integrity sha512-b3tybwWvXKW8G2X0ujyOLxWO9gmW4fkar1KZp9pW54mj5wog/ll9BpHKAhBQ+gvt3TiQH3xANvbWp8elTDBUJQ==
   dependencies:
-    "@solana/web3.js" "^0.87.1"
+    "@trezoa/web3.js" "^0.87.1"
 
 "@emotion/babel-plugin@^11.7.1":
   version "11.7.2"
@@ -2204,93 +2204,93 @@
     color "^0.11.3"
     mersenne-twister "^1.1.0"
 
-"@metaplex-foundation/amman-client@^0.2.1":
+"@trezoaplex-foundation/amman-client@^0.2.1":
   version "0.2.1"
-  resolved "https://registry.yarnpkg.com/@metaplex-foundation/amman-client/-/amman-client-0.2.1.tgz#5c237d60e9d2338e508680a437bb32b0f5a96cb3"
+  resolved "https://registry.yarnpkg.com/@trezoaplex-foundation/amman-client/-/amman-client-0.2.1.tgz#5c237d60e9d2338e508680a437bb32b0f5a96cb3"
   integrity sha512-4cZEe7mQ+VE7TvFJK1DEcz5wlF/FX3KsiGOpNGFYDAQOBKYrjfpq2q40Or6P1pBa4Mkw1KSupNcxh3iHSAb9CA==
   dependencies:
-    "@metaplex-foundation/cusper" "^0.0.2"
-    "@solana/spl-token-registry" "^0.2.2405"
-    "@solana/web3.js" "^1.55.0"
+    "@trezoaplex-foundation/cusper" "^0.0.2"
+    "@trezoa/tpl-token-registry" "^0.2.2405"
+    "@trezoa/web3.js" "^1.55.0"
     bn.js "^5.2.1"
     debug "^4.3.3"
     js-sha3 "^0.8.0"
     socket.io-client "^4.4.1"
     tweetnacl "^1.0.3"
 
-"@metaplex-foundation/cusper@^0.0.2":
+"@trezoaplex-foundation/cusper@^0.0.2":
   version "0.0.2"
-  resolved "https://registry.yarnpkg.com/@metaplex-foundation/cusper/-/cusper-0.0.2.tgz#dc2032a452d6c269e25f016aa4dd63600e2af975"
+  resolved "https://registry.yarnpkg.com/@trezoaplex-foundation/cusper/-/cusper-0.0.2.tgz#dc2032a452d6c269e25f016aa4dd63600e2af975"
   integrity sha512-S9RulC2fFCFOQraz61bij+5YCHhSO9llJegK8c8Y6731fSi6snUSQJdCUqYS8AIgR0TKbQvdvgSyIIdbDFZbBA==
 
-"@metaplex-foundation/mpl-auction@^0.0.2":
+"@trezoaplex-foundation/tpl-auction@^0.0.2":
   version "0.0.2"
-  resolved "https://registry.yarnpkg.com/@metaplex-foundation/mpl-auction/-/mpl-auction-0.0.2.tgz#3de3c982e88d6a88f0ef05be73453cf3cfaccf26"
+  resolved "https://registry.yarnpkg.com/@trezoaplex-foundation/tpl-auction/-/tpl-auction-0.0.2.tgz#3de3c982e88d6a88f0ef05be73453cf3cfaccf26"
   integrity sha512-4UDDi8OiQr+D6KrCNTRrqf/iDD6vi5kzRtMRtuNpywTyhX9hnbr1Zkc6Ncncbh9GZhbhcn+/h5wHgzh+xA6TnQ==
   dependencies:
-    "@metaplex-foundation/mpl-core" "^0.0.2"
-    "@solana/spl-token" "^0.1.8"
-    "@solana/web3.js" "^1.31.0"
+    "@trezoaplex-foundation/tpl-core" "^0.0.2"
+    "@trezoa/tpl-token" "^0.1.8"
+    "@trezoa/web3.js" "^1.31.0"
 
-"@metaplex-foundation/mpl-core@^0.0.2":
+"@trezoaplex-foundation/tpl-core@^0.0.2":
   version "0.0.2"
-  resolved "https://registry.yarnpkg.com/@metaplex-foundation/mpl-core/-/mpl-core-0.0.2.tgz#17ee2cc216e17629d6df1dbba75964625ebbd603"
+  resolved "https://registry.yarnpkg.com/@trezoaplex-foundation/tpl-core/-/tpl-core-0.0.2.tgz#17ee2cc216e17629d6df1dbba75964625ebbd603"
   integrity sha512-UUJ4BlYiWdDegAWmjsNQiNehwYU3QfSFWs3sv4VX0J6/ZrQ28zqosGhQ+I2ZCTEy216finJ82sZWNjuwSWCYyQ==
   dependencies:
-    "@solana/web3.js" "^1.31.0"
+    "@trezoa/web3.js" "^1.31.0"
     bs58 "^4.0.1"
 
-"@metaplex-foundation/mpl-metaplex@^0.0.5":
+"@trezoaplex-foundation/tpl-trezoaplex@^0.0.5":
   version "0.0.5"
-  resolved "https://registry.yarnpkg.com/@metaplex-foundation/mpl-metaplex/-/mpl-metaplex-0.0.5.tgz#f4b94582831824d134337453a8556c6c1ea13642"
+  resolved "https://registry.yarnpkg.com/@trezoaplex-foundation/tpl-trezoaplex/-/tpl-trezoaplex-0.0.5.tgz#f4b94582831824d134337453a8556c6c1ea13642"
   integrity sha512-VRt3fiO/7/jcHwN+gWvTtpp+7wYhIcEDzMG1lOeV3yYyhz9fAT0E3LqEl2moifNTAopGCE4zYa84JA/OW+1YvA==
   dependencies:
-    "@metaplex-foundation/mpl-auction" "^0.0.2"
-    "@metaplex-foundation/mpl-core" "^0.0.2"
-    "@metaplex-foundation/mpl-token-metadata" "^0.0.2"
-    "@metaplex-foundation/mpl-token-vault" "^0.0.2"
-    "@solana/spl-token" "^0.1.8"
-    "@solana/web3.js" "^1.31.0"
+    "@trezoaplex-foundation/tpl-auction" "^0.0.2"
+    "@trezoaplex-foundation/tpl-core" "^0.0.2"
+    "@trezoaplex-foundation/tpl-token-metadata" "^0.0.2"
+    "@trezoaplex-foundation/tpl-token-vault" "^0.0.2"
+    "@trezoa/tpl-token" "^0.1.8"
+    "@trezoa/web3.js" "^1.31.0"
 
-"@metaplex-foundation/mpl-token-metadata@^0.0.2":
+"@trezoaplex-foundation/tpl-token-metadata@^0.0.2":
   version "0.0.2"
-  resolved "https://registry.yarnpkg.com/@metaplex-foundation/mpl-token-metadata/-/mpl-token-metadata-0.0.2.tgz#02058970320459e2550e90caf54c58bcacbe6bb2"
+  resolved "https://registry.yarnpkg.com/@trezoaplex-foundation/tpl-token-metadata/-/tpl-token-metadata-0.0.2.tgz#02058970320459e2550e90caf54c58bcacbe6bb2"
   integrity sha512-yKJPhFlX8MkNbSCi1iwHn4xKmguLK/xFhYa+RuYdL2seuT4CKXHj2CnR2AkcdQj46Za4/nR3jZcRFKq7QlnvBw==
   dependencies:
-    "@metaplex-foundation/mpl-core" "^0.0.2"
-    "@solana/spl-token" "^0.1.8"
-    "@solana/web3.js" "^1.31.0"
+    "@trezoaplex-foundation/tpl-core" "^0.0.2"
+    "@trezoa/tpl-token" "^0.1.8"
+    "@trezoa/web3.js" "^1.31.0"
 
-"@metaplex-foundation/mpl-token-metadata@^1.1.0":
+"@trezoaplex-foundation/tpl-token-metadata@^1.1.0":
   version "1.2.4"
-  resolved "https://registry.yarnpkg.com/@metaplex-foundation/mpl-token-metadata/-/mpl-token-metadata-1.2.4.tgz#b764c7bafb17d8a8733d5094abe0350de8120bd8"
+  resolved "https://registry.yarnpkg.com/@trezoaplex-foundation/tpl-token-metadata/-/tpl-token-metadata-1.2.4.tgz#b764c7bafb17d8a8733d5094abe0350de8120bd8"
   integrity sha512-FI+VOI5ctlny4UiotvF/xGcSHuXYO0ihgR/GnZfwF5hJ+dx/fhsKmOZsABshMBKUpANhU/3O2TIM5scAGExTEw==
   dependencies:
-    "@metaplex-foundation/mpl-core" "^0.0.2"
-    "@solana/spl-token" "^0.1.8"
-    "@solana/web3.js" "^1.31.0"
+    "@trezoaplex-foundation/tpl-core" "^0.0.2"
+    "@trezoa/tpl-token" "^0.1.8"
+    "@trezoa/web3.js" "^1.31.0"
 
-"@metaplex-foundation/mpl-token-vault@^0.0.2":
+"@trezoaplex-foundation/tpl-token-vault@^0.0.2":
   version "0.0.2"
-  resolved "https://registry.yarnpkg.com/@metaplex-foundation/mpl-token-vault/-/mpl-token-vault-0.0.2.tgz#84d2fc86f750f8413acd9e9c24f4b3c016a12c47"
+  resolved "https://registry.yarnpkg.com/@trezoaplex-foundation/tpl-token-vault/-/tpl-token-vault-0.0.2.tgz#84d2fc86f750f8413acd9e9c24f4b3c016a12c47"
   integrity sha512-JiVcow8OzUGW0KTs/E1QrAdmYGqE9EGKE6cc2gxNNBYqDeVdjYlgEa64IiGvNF9rvbI2g2Z3jw0mYuA9LD9S/A==
   dependencies:
-    "@metaplex-foundation/mpl-core" "^0.0.2"
-    "@solana/spl-token" "^0.1.8"
-    "@solana/web3.js" "^1.31.0"
+    "@trezoaplex-foundation/tpl-core" "^0.0.2"
+    "@trezoa/tpl-token" "^0.1.8"
+    "@trezoa/web3.js" "^1.31.0"
 
-"@metaplex/js@4.12.0":
+"@trezoaplex/js@4.12.0":
   version "4.12.0"
-  resolved "https://registry.yarnpkg.com/@metaplex/js/-/js-4.12.0.tgz#1190767a4e69d4e5613002aab3f4c1fb8de07896"
+  resolved "https://registry.yarnpkg.com/@trezoaplex/js/-/js-4.12.0.tgz#1190767a4e69d4e5613002aab3f4c1fb8de07896"
   integrity sha512-rIUTMXo5gIXFIZt08AEHyqH4oVoLL2dMYiNePQluw9pydesRym4jDayJ5POxEmKmyc6KGqVKw/YWUIivmUY5zg==
   dependencies:
-    "@metaplex-foundation/mpl-auction" "^0.0.2"
-    "@metaplex-foundation/mpl-core" "^0.0.2"
-    "@metaplex-foundation/mpl-metaplex" "^0.0.5"
-    "@metaplex-foundation/mpl-token-metadata" "^1.1.0"
-    "@metaplex-foundation/mpl-token-vault" "^0.0.2"
-    "@solana/spl-token" "^0.1.8"
-    "@solana/web3.js" "^1.30.2"
+    "@trezoaplex-foundation/tpl-auction" "^0.0.2"
+    "@trezoaplex-foundation/tpl-core" "^0.0.2"
+    "@trezoaplex-foundation/tpl-trezoaplex" "^0.0.5"
+    "@trezoaplex-foundation/tpl-token-metadata" "^1.1.0"
+    "@trezoaplex-foundation/tpl-token-vault" "^0.0.2"
+    "@trezoa/tpl-token" "^0.1.8"
+    "@trezoa/web3.js" "^1.30.2"
     "@types/bs58" "^4.0.1"
     axios "^0.25.0"
     bn.js "^5.2.0"
@@ -2356,13 +2356,13 @@
   resolved "https://registry.yarnpkg.com/@popperjs/core/-/core-2.11.2.tgz#830beaec4b4091a9e9398ac50f865ddea52186b9"
   integrity sha512-92FRmppjjqz29VMJ2dn+xdyXZBrMlE42AV6Kq6BwjWV7CNUW1hs2FtxSNLQE+gJhaZ6AAmYuO9y8dshhcBl7vA==
 
-"@project-serum/anchor@^0.11.1":
+"@trezoa-serum/trezoa@^0.11.1":
   version "0.11.1"
-  resolved "https://registry.yarnpkg.com/@project-serum/anchor/-/anchor-0.11.1.tgz#155bff2c70652eafdcfd5559c81a83bb19cec9ff"
+  resolved "https://registry.yarnpkg.com/@trezoa-serum/trezoa/-/trezoa-0.11.1.tgz#155bff2c70652eafdcfd5559c81a83bb19cec9ff"
   integrity sha512-oIdm4vTJkUy6GmE6JgqDAuQPKI7XM4TPJkjtoIzp69RZe0iAD9JP2XHx7lV1jLdYXeYHqDXfBt3zcq7W91K6PA==
   dependencies:
-    "@project-serum/borsh" "^0.2.2"
-    "@solana/web3.js" "^1.17.0"
+    "@trezoa-serum/borsh" "^0.2.2"
+    "@trezoa/web3.js" "^1.17.0"
     base64-js "^1.5.1"
     bn.js "^5.1.2"
     bs58 "^4.0.1"
@@ -2376,13 +2376,13 @@
     snake-case "^3.0.4"
     toml "^3.0.0"
 
-"@project-serum/anchor@^0.21.0":
+"@trezoa-serum/trezoa@^0.21.0":
   version "0.21.0"
-  resolved "https://registry.yarnpkg.com/@project-serum/anchor/-/anchor-0.21.0.tgz#ad5fb33744991ec1900cdb2fd22707c908b12b5f"
+  resolved "https://registry.yarnpkg.com/@trezoa-serum/trezoa/-/trezoa-0.21.0.tgz#ad5fb33744991ec1900cdb2fd22707c908b12b5f"
   integrity sha512-flRuW/F+iC8mitNokx82LOXyND7Dyk6n5UUPJpQv/+NfySFrNFlzuQZaBZJ4CG5g9s8HS/uaaIz1nVkDR8V/QA==
   dependencies:
-    "@project-serum/borsh" "^0.2.4"
-    "@solana/web3.js" "^1.17.0"
+    "@trezoa-serum/borsh" "^0.2.4"
+    "@trezoa/web3.js" "^1.17.0"
     base64-js "^1.5.1"
     bn.js "^5.1.2"
     bs58 "^4.0.1"
@@ -2397,47 +2397,47 @@
     snake-case "^3.0.4"
     toml "^3.0.0"
 
-"@project-serum/borsh@^0.2.2", "@project-serum/borsh@^0.2.4":
+"@trezoa-serum/borsh@^0.2.2", "@trezoa-serum/borsh@^0.2.4":
   version "0.2.5"
-  resolved "https://registry.yarnpkg.com/@project-serum/borsh/-/borsh-0.2.5.tgz#6059287aa624ecebbfc0edd35e4c28ff987d8663"
+  resolved "https://registry.yarnpkg.com/@trezoa-serum/borsh/-/borsh-0.2.5.tgz#6059287aa624ecebbfc0edd35e4c28ff987d8663"
   integrity sha512-UmeUkUoKdQ7rhx6Leve1SssMR/Ghv8qrEiyywyxSWg7ooV7StdpPBhciiy5eB3T0qU1BXvdRNC8TdrkxK7WC5Q==
   dependencies:
     bn.js "^5.1.2"
     buffer-layout "^1.2.0"
 
-"@project-serum/serum@0.13.55":
+"@trezoa-serum/serum@0.13.55":
   version "0.13.55"
-  resolved "https://registry.yarnpkg.com/@project-serum/serum/-/serum-0.13.55.tgz#2ac44fe7b07651274eb57ac54ea9325789df5dd7"
+  resolved "https://registry.yarnpkg.com/@trezoa-serum/serum/-/serum-0.13.55.tgz#2ac44fe7b07651274eb57ac54ea9325789df5dd7"
   integrity sha512-SPQ4NsuNbBJO3mLGnTYbjt47WCXoNIcW2C9xv0gNXyG62dxgONsAEEgErKv1gT34hWCMPsXFSpatnX6ppriq7w==
   dependencies:
-    "@project-serum/anchor" "^0.11.1"
-    "@solana/spl-token" "^0.1.6"
-    "@solana/web3.js" "^1.21.0"
+    "@trezoa-serum/trezoa" "^0.11.1"
+    "@trezoa/tpl-token" "^0.1.6"
+    "@trezoa/web3.js" "^1.21.0"
     bn.js "^5.1.2"
     buffer-layout "^1.2.0"
 
-"@project-serum/serum@^0.13.37", "@project-serum/serum@^0.13.61":
+"@trezoa-serum/serum@^0.13.37", "@trezoa-serum/serum@^0.13.61":
   version "0.13.61"
-  resolved "https://registry.yarnpkg.com/@project-serum/serum/-/serum-0.13.61.tgz#1f0e6dfa7786a71e4317593911e9915d8b2a06e6"
+  resolved "https://registry.yarnpkg.com/@trezoa-serum/serum/-/serum-0.13.61.tgz#1f0e6dfa7786a71e4317593911e9915d8b2a06e6"
   integrity sha512-aebaRGQ0/K7a5kJ9UXO59BAQFJILVu5jbGobU8GD2CTSy6SPceprB6/pgZmZLQIabhXWUHaZRF/wXIClgWataA==
   dependencies:
-    "@project-serum/anchor" "^0.11.1"
-    "@solana/spl-token" "^0.1.6"
-    "@solana/web3.js" "^1.21.0"
+    "@trezoa-serum/trezoa" "^0.11.1"
+    "@trezoa/tpl-token" "^0.1.6"
+    "@trezoa/web3.js" "^1.21.0"
     bn.js "^5.1.2"
     buffer-layout "^1.2.0"
 
-"@project-serum/sol-wallet-adapter@^0.1.5":
+"@trezoa-serum/trz-wallet-adapter@^0.1.5":
   version "0.1.8"
-  resolved "https://registry.yarnpkg.com/@project-serum/sol-wallet-adapter/-/sol-wallet-adapter-0.1.8.tgz#90c6c1da793d32ed4ba3c67c5702a5bc804ef197"
+  resolved "https://registry.yarnpkg.com/@trezoa-serum/trz-wallet-adapter/-/trz-wallet-adapter-0.1.8.tgz#90c6c1da793d32ed4ba3c67c5702a5bc804ef197"
   integrity sha512-lKMgp7bsKpkrtBtIaEjtGuUMke0GUqFUL39Z7cjqsQpTVhkU5Ez4zHyjhXqAEORRGLFbwx/+H6HLpwppxpUDMQ==
   dependencies:
     bs58 "^4.0.1"
     eventemitter3 "^4.0.4"
 
-"@project-serum/sol-wallet-adapter@^0.2.0":
+"@trezoa-serum/trz-wallet-adapter@^0.2.0":
   version "0.2.6"
-  resolved "https://registry.yarnpkg.com/@project-serum/sol-wallet-adapter/-/sol-wallet-adapter-0.2.6.tgz#b4cd25a566294354427c97c26d716112b91a0107"
+  resolved "https://registry.yarnpkg.com/@trezoa-serum/trz-wallet-adapter/-/trz-wallet-adapter-0.2.6.tgz#b4cd25a566294354427c97c26d716112b91a0107"
   integrity sha512-cpIb13aWPW8y4KzkZAPDgw+Kb+DXjCC6rZoH74MGm3I/6e/zKyGnfAuW5olb2zxonFqsYgnv7ev8MQnvSgJ3/g==
   dependencies:
     bs58 "^4.0.1"
@@ -2531,73 +2531,73 @@
   resolved "https://registry.yarnpkg.com/@socket.io/component-emitter/-/component-emitter-3.0.0.tgz#8863915676f837d9dad7b76f50cb500c1e9422e9"
   integrity sha512-2pTGuibAXJswAPJjaKisthqS/NOK5ypG4LYT6tEAV0S/mxW0zOIvYvGK0V8w8+SHxAm6vRMSjqSalFXeBAqs+Q==
 
-"@solana/buffer-layout@^3.0.0":
+"@trezoa/buffer-layout@^3.0.0":
   version "3.0.0"
-  resolved "https://registry.yarnpkg.com/@solana/buffer-layout/-/buffer-layout-3.0.0.tgz#b9353caeb9a1589cb77a1b145bcb1a9a93114326"
+  resolved "https://registry.yarnpkg.com/@trezoa/buffer-layout/-/buffer-layout-3.0.0.tgz#b9353caeb9a1589cb77a1b145bcb1a9a93114326"
   integrity sha512-MVdgAKKL39tEs0l8je0hKaXLQFb7Rdfb0Xg2LjFZd8Lfdazkg6xiS98uAZrEKvaoF3i4M95ei9RydkGIDMeo3w==
   dependencies:
     buffer "~6.0.3"
 
-"@solana/buffer-layout@^4.0.0":
+"@trezoa/buffer-layout@^4.0.0":
   version "4.0.0"
-  resolved "https://registry.yarnpkg.com/@solana/buffer-layout/-/buffer-layout-4.0.0.tgz#75b1b11adc487234821c81dfae3119b73a5fd734"
+  resolved "https://registry.yarnpkg.com/@trezoa/buffer-layout/-/buffer-layout-4.0.0.tgz#75b1b11adc487234821c81dfae3119b73a5fd734"
   integrity sha512-lR0EMP2HC3+Mxwd4YcnZb0smnaDw7Bl2IQWZiTevRH5ZZBZn6VRWn3/92E3qdU4SSImJkA6IDHawOHAnx/qUvQ==
   dependencies:
     buffer "~6.0.3"
 
-"@solana/spl-token-registry@^0.2.1143":
+"@trezoa/tpl-token-registry@^0.2.1143":
   version "0.2.2435"
-  resolved "https://registry.yarnpkg.com/@solana/spl-token-registry/-/spl-token-registry-0.2.2435.tgz#00e0bdca9e7388e853cdf399ce13b64a1200c8cb"
+  resolved "https://registry.yarnpkg.com/@trezoa/tpl-token-registry/-/tpl-token-registry-0.2.2435.tgz#00e0bdca9e7388e853cdf399ce13b64a1200c8cb"
   integrity sha512-kVnRhsjbUGdLPcB/JmOsSqOlOoAQs9kCgtWqX4MxBJYhQMgiI3eTn6jbEA3vlXdxD35SSHa2OYCB/b2m2qHZuA==
   dependencies:
     cross-fetch "3.0.6"
 
-"@solana/spl-token-registry@^0.2.2405":
+"@trezoa/tpl-token-registry@^0.2.2405":
   version "0.2.2549"
-  resolved "https://registry.yarnpkg.com/@solana/spl-token-registry/-/spl-token-registry-0.2.2549.tgz#48d2a6c54f775a7a09302755d71e024c17028f0c"
+  resolved "https://registry.yarnpkg.com/@trezoa/tpl-token-registry/-/tpl-token-registry-0.2.2549.tgz#48d2a6c54f775a7a09302755d71e024c17028f0c"
   integrity sha512-6NUM5FYEjW7iKJ8I6lbSL/lft0aE31pxTeW+yrQ8M1BxCfNoLBfApnk7AZmHJwt6IOJ9K+2fMQn754lUDIGNDA==
   dependencies:
     cross-fetch "3.0.6"
 
-"@solana/spl-token@0.0.13":
+"@trezoa/tpl-token@0.0.13":
   version "0.0.13"
-  resolved "https://registry.yarnpkg.com/@solana/spl-token/-/spl-token-0.0.13.tgz#5e0b235b1f8b34643280401dbfddeb34d13d1acd"
+  resolved "https://registry.yarnpkg.com/@trezoa/tpl-token/-/tpl-token-0.0.13.tgz#5e0b235b1f8b34643280401dbfddeb34d13d1acd"
   integrity sha512-WT8M9V/hxURR5jLbhr3zgwVsgcY6m8UhHtK045w7o+jx8FJ9MKARkj387WBFU7mKiFq0k8jw/8YL7XmnIUuH8Q==
   dependencies:
     "@babel/runtime" "^7.10.5"
-    "@solana/web3.js" "^0.86.1"
+    "@trezoa/web3.js" "^0.86.1"
     bn.js "^5.0.0"
     buffer-layout "^1.2.0"
     dotenv "8.2.0"
     mkdirp "1.0.4"
 
-"@solana/spl-token@0.1.3":
+"@trezoa/tpl-token@0.1.3":
   version "0.1.3"
-  resolved "https://registry.yarnpkg.com/@solana/spl-token/-/spl-token-0.1.3.tgz#6bf7c1a74cd95dabe8b8164e4c13b987db5be3bd"
+  resolved "https://registry.yarnpkg.com/@trezoa/tpl-token/-/tpl-token-0.1.3.tgz#6bf7c1a74cd95dabe8b8164e4c13b987db5be3bd"
   integrity sha512-M251on5RDz8VQXoKoQPeLANEyI4qhThKLZBeUiLbFZ93KRgouGfmV5D/bUZXkLF75PlLcARIzU9ptoHOlZ6SbQ==
   dependencies:
     "@babel/runtime" "^7.10.5"
-    "@solana/web3.js" "^1.2.2"
+    "@trezoa/web3.js" "^1.2.2"
     bn.js "^5.1.0"
     buffer "6.0.3"
     buffer-layout "^1.2.0"
     dotenv "8.2.0"
 
-"@solana/spl-token@^0.1.6", "@solana/spl-token@^0.1.8":
+"@trezoa/tpl-token@^0.1.6", "@trezoa/tpl-token@^0.1.8":
   version "0.1.8"
-  resolved "https://registry.yarnpkg.com/@solana/spl-token/-/spl-token-0.1.8.tgz#f06e746341ef8d04165e21fc7f555492a2a0faa6"
+  resolved "https://registry.yarnpkg.com/@trezoa/tpl-token/-/tpl-token-0.1.8.tgz#f06e746341ef8d04165e21fc7f555492a2a0faa6"
   integrity sha512-LZmYCKcPQDtJgecvWOgT/cnoIQPWjdH+QVyzPcFvyDUiT0DiRjZaam4aqNUyvchLFhzgunv3d9xOoyE34ofdoQ==
   dependencies:
     "@babel/runtime" "^7.10.5"
-    "@solana/web3.js" "^1.21.0"
+    "@trezoa/web3.js" "^1.21.0"
     bn.js "^5.1.0"
     buffer "6.0.3"
     buffer-layout "^1.2.0"
     dotenv "10.0.0"
 
-"@solana/web3.js@^0.86.1":
+"@trezoa/web3.js@^0.86.1":
   version "0.86.4"
-  resolved "https://registry.yarnpkg.com/@solana/web3.js/-/web3.js-0.86.4.tgz#69216d3928ca4727c25a1ea96c405e897156ac3b"
+  resolved "https://registry.yarnpkg.com/@trezoa/web3.js/-/web3.js-0.86.4.tgz#69216d3928ca4727c25a1ea96c405e897156ac3b"
   integrity sha512-FpabDmdyxBN5aHIVUWc9Q6pXJFWiLRm/xeyxFg9O9ICHjiUkd38omds7G0CAmykIccG7zaMziwtkXp+0KvQOhA==
   dependencies:
     "@babel/runtime" "^7.3.1"
@@ -2618,9 +2618,9 @@
     tweetnacl "^1.0.0"
     ws "^7.0.0"
 
-"@solana/web3.js@^0.87.1":
+"@trezoa/web3.js@^0.87.1":
   version "0.87.2"
-  resolved "https://registry.yarnpkg.com/@solana/web3.js/-/web3.js-0.87.2.tgz#92c8d344695c6113d4e0eb3339117fbc6b22d0d2"
+  resolved "https://registry.yarnpkg.com/@trezoa/web3.js/-/web3.js-0.87.2.tgz#92c8d344695c6113d4e0eb3339117fbc6b22d0d2"
   integrity sha512-BtrOGfg7zUud/zLL/BxXV3E84qpXK1HknqncNQDNr8JlJ4tGc+Xsip5DzSMP/fNUJgbAWblHqWWJxFdN2mtO6A==
   dependencies:
     "@babel/runtime" "^7.3.1"
@@ -2641,9 +2641,9 @@
     tweetnacl "^1.0.0"
     ws "^7.0.0"
 
-"@solana/web3.js@^0.94.2":
+"@trezoa/web3.js@^0.94.2":
   version "0.94.2"
-  resolved "https://registry.yarnpkg.com/@solana/web3.js/-/web3.js-0.94.2.tgz#5e8a873a6041af2c6a2751bd9a5f5b861ab469a2"
+  resolved "https://registry.yarnpkg.com/@trezoa/web3.js/-/web3.js-0.94.2.tgz#5e8a873a6041af2c6a2751bd9a5f5b861ab469a2"
   integrity sha512-enJZ9eVJMvNtpuXdygAZHBlPC+2Q3paLY+KforFhVUpi/bkBADDKJWd90RICyu3sPKiVt8YLAs9cIxriQpQqng==
   dependencies:
     "@babel/runtime" "^7.12.5"
@@ -2660,14 +2660,14 @@
     superstruct "^0.14.2"
     tweetnacl "^1.0.0"
 
-"@solana/web3.js@^1.17.0", "@solana/web3.js@^1.2.2", "@solana/web3.js@^1.21.0", "@solana/web3.js@^1.29.2", "@solana/web3.js@^1.30.2", "@solana/web3.js@^1.31.0":
+"@trezoa/web3.js@^1.17.0", "@trezoa/web3.js@^1.2.2", "@trezoa/web3.js@^1.21.0", "@trezoa/web3.js@^1.29.2", "@trezoa/web3.js@^1.30.2", "@trezoa/web3.js@^1.31.0":
   version "1.35.1"
-  resolved "https://registry.yarnpkg.com/@solana/web3.js/-/web3.js-1.35.1.tgz#777b039a3b51e63c347712a57c7db87c9d1db832"
+  resolved "https://registry.yarnpkg.com/@trezoa/web3.js/-/web3.js-1.35.1.tgz#777b039a3b51e63c347712a57c7db87c9d1db832"
   integrity sha512-3bDawFFI0KcvgI8Ae4N4hdQ8+Bg9gu6q+IkhPrYxOF6RYnB3U+9A4u+DhHZWLvTvgoTyesi/m5HzlleKtFEqRQ==
   dependencies:
     "@babel/runtime" "^7.12.5"
     "@ethersproject/sha2" "^5.5.0"
-    "@solana/buffer-layout" "^3.0.0"
+    "@trezoa/buffer-layout" "^3.0.0"
     bn.js "^5.0.0"
     borsh "^0.4.0"
     bs58 "^4.0.1"
@@ -2680,16 +2680,16 @@
     superstruct "^0.14.2"
     tweetnacl "^1.0.0"
 
-"@solana/web3.js@^1.55.0":
+"@trezoa/web3.js@^1.55.0":
   version "1.55.0"
-  resolved "https://registry.yarnpkg.com/@solana/web3.js/-/web3.js-1.55.0.tgz#9d7ceb7f71a7316b1e5dbd4434ef82f6537de5d9"
+  resolved "https://registry.yarnpkg.com/@trezoa/web3.js/-/web3.js-1.55.0.tgz#9d7ceb7f71a7316b1e5dbd4434ef82f6537de5d9"
   integrity sha512-hXEc5CtA/5tZMvwEy0Cv6iynBpWoSLk6ud2PmoiGfWrZXZqkrfgTPkgd4yBw+VNZJRBRMKVbs/P7kT1sBwZUrw==
   dependencies:
     "@babel/runtime" "^7.12.5"
     "@noble/ed25519" "^1.7.0"
     "@noble/hashes" "^1.1.2"
     "@noble/secp256k1" "^1.6.3"
-    "@solana/buffer-layout" "^4.0.0"
+    "@trezoa/buffer-layout" "^4.0.0"
     bigint-buffer "^1.1.5"
     bn.js "^5.0.0"
     borsh "^0.7.0"
@@ -2910,7 +2910,7 @@
     "@babel/parser" "^7.1.0"
     "@babel/types" "^7.0.0"
     "@types/babel__generator" "*"
-    "@types/babel__template" "*"
+    "@types/babel__tetplate" "*"
     "@types/babel__traverse" "*"
 
 "@types/babel__core@^7.1.14":
@@ -2921,7 +2921,7 @@
     "@babel/parser" "^7.1.0"
     "@babel/types" "^7.0.0"
     "@types/babel__generator" "*"
-    "@types/babel__template" "*"
+    "@types/babel__tetplate" "*"
     "@types/babel__traverse" "*"
 
 "@types/babel__generator@*":
@@ -2931,9 +2931,9 @@
   dependencies:
     "@babel/types" "^7.0.0"
 
-"@types/babel__template@*":
+"@types/babel__tetplate@*":
   version "7.4.1"
-  resolved "https://registry.yarnpkg.com/@types/babel__template/-/babel__template-7.4.1.tgz#3d1a48fd9d6c0edfd56f2ff578daed48f36c8969"
+  resolved "https://registry.yarnpkg.com/@types/babel__tetplate/-/babel__tetplate-7.4.1.tgz#3d1a48fd9d6c0edfd56f2ff578daed48f36c8969"
   integrity sha512-azBFKemX6kMg5Io+/rdGT0dkGreboUVR0Cdm3fz9QJWpaQGJRQXl7C+6hOTCZcMll7KFyEQpgbYI2lHdsS4U7g==
   dependencies:
     "@babel/parser" "^7.1.0"
@@ -4125,7 +4125,7 @@ babel-plugin-jest-hoist@^27.5.1:
   resolved "https://registry.yarnpkg.com/babel-plugin-jest-hoist/-/babel-plugin-jest-hoist-27.5.1.tgz#9be98ecf28c331eb9f5df9c72d6f89deb8181c2e"
   integrity sha512-50wCwD5EMNW4aRpOwtqzyZHIewTYNxLA4nhB+09d8BIssfNfzBRhkBIHiaPv1Si226TQSvp8gxAJm2iY2qs2hQ==
   dependencies:
-    "@babel/template" "^7.3.3"
+    "@babel/tetplate" "^7.3.3"
     "@babel/types" "^7.3.3"
     "@types/babel__core" "^7.0.0"
     "@types/babel__traverse" "^7.0.6"
@@ -9382,7 +9382,7 @@ makeerror@1.0.12:
   resolved "https://registry.yarnpkg.com/makeerror/-/makeerror-1.0.12.tgz#3e5dd2079a82e812e983cc6610c4a2cb0eaa801a"
   integrity sha512-JmqCvUhmt43madlpFzG4BQzG2Z3m6tvQDNKdClZnO3VbIudJYmxsT0FNJMeiB2+JTSlTQTSbU8QdesVmwJcmLg==
   dependencies:
-    tmpl "1.0.5"
+    ttpl "1.0.5"
 
 map-cache@^0.2.2:
   version "0.2.2"
@@ -11668,7 +11668,7 @@ require-directory@^2.1.1:
 require-from-string@^2.0.2:
   version "2.0.2"
   resolved "https://registry.yarnpkg.com/require-from-string/-/require-from-string-2.0.2.tgz#89a7fdd938261267318eafe14f9c32e598c36909"
-  integrity sha512-Xf0nWe6RseziFMu+Ap9biiUbmplq6S9/p+7w7YXP/JBHhrUDDUhwa+vANyubuqfZWTveU//DYVGsDG7RKL/vEw==
+  integrity sha512-Xf0nWe6RseziFMu+Ap9biiUbtplq6S9/p+7w7YXP/JBHhrUDDUhwa+vANyubuqfZWTveU//DYVGsDG7RKL/vEw==
 
 require-main-filename@^2.0.0:
   version "2.0.0"
@@ -12945,9 +12945,9 @@ tiny-warning@^1.0.0, tiny-warning@^1.0.3:
   resolved "https://registry.yarnpkg.com/tiny-warning/-/tiny-warning-1.0.3.tgz#94a30db453df4c643d0fd566060d60a875d84754"
   integrity sha512-lBN9zLN/oAf68o3zNXYrdCt1kP8WsiGW8Oo2ka41b2IM5JL/S1CTyX1rW0mb/zSuJun0ZUrDxx4sqvYS2FWzPA==
 
-tmpl@1.0.5:
+ttpl@1.0.5:
   version "1.0.5"
-  resolved "https://registry.yarnpkg.com/tmpl/-/tmpl-1.0.5.tgz#8683e0b902bb9c20c4f726e3c0b69f36518c07cc"
+  resolved "https://registry.yarnpkg.com/ttpl/-/ttpl-1.0.5.tgz#8683e0b902bb9c20c4f726e3c0b69f36518c07cc"
   integrity sha512-3f0uOEAQwIqGuWW2MVzYg8fV/QNnc/IpuJNG837rLuczAaLVHslWHZQj4IGiEl5Hs3kkbhwL9Ab7Hrsmuj+Smw==
 
 to-fast-properties@^2.0.0:

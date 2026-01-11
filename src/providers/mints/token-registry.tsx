@@ -5,7 +5,7 @@ import {
   TokenInfo,
   TokenListContainer,
   Strategy,
-} from "@solana/spl-token-registry";
+} from "@trezoa/tpl-token-registry";
 import {
   Cluster,
   tokenRegistryClusterSlug,
@@ -24,7 +24,7 @@ export function TokenRegistryProvider({ children }: ProviderProps) {
 
   React.useEffect(() => {
     new TokenListProvider()
-      .resolve(Strategy.Solana)
+      .resolve(Strategy.Trezoa)
       .then((tokens: TokenListContainer) => {
         const tokenList =
           cluster === Cluster.Custom

@@ -1,5 +1,5 @@
-import { PerfSample } from "@solana/web3.js";
-import { ClusterStatsStatus } from "./solanaClusterStats";
+import { PerfSample } from "@trezoa/web3.js";
+import { ClusterStatsStatus } from "./trezoaClusterStats";
 
 export type PerformanceInfo = {
   status: ClusterStatsStatus;

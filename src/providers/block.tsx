@@ -1,6 +1,6 @@
 import React from "react";
 import * as Cache from "providers/cache";
-import { Connection, BlockResponse } from "@solana/web3.js";
+import { Connection, BlockResponse } from "@trezoa/web3.js";
 import { useCluster, Cluster } from "./cluster";
 
 export enum FetchStatus {

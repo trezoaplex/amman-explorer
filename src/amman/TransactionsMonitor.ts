@@ -1,4 +1,4 @@
-import { LOCALHOST } from "@metaplex-foundation/amman-client";
+import { LOCALHOST } from "@trezoaplex-foundation/amman-client";
 import { strict as assert } from "assert";
 import {
   Connection,
@@ -6,7 +6,7 @@ import {
   Logs,
   TransactionError,
   TransactionSignature,
-} from "@solana/web3.js";
+} from "@trezoa/web3.js";
 import { AmmanClient, CLEAR_TRANSACTIONS } from "./amman-client";
 import { getLatestTransactionSignatures } from "./queries";
 

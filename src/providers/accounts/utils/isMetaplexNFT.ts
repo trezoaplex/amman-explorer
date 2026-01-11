@@ -1,12 +1,12 @@
 import { MintAccountInfo } from "validators/accounts/token";
 import { ProgramData } from "..";
 
-export default function isMetaplexNFT(
+export default function isTrezoaplexNFT(
   data?: ProgramData,
   mintInfo?: MintAccountInfo
 ) {
   return (
-    data?.program === "spl-token" &&
+    data?.program === "tpl-token" &&
     data?.parsed.type === "mint" &&
     data?.nftData &&
     mintInfo?.decimals === 0 &&

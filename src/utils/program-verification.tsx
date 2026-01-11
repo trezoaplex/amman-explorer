@@ -1,4 +1,4 @@
-import { PublicKey } from "@solana/web3.js";
+import { PublicKey } from "@trezoa/web3.js";
 import { useEffect, useState } from "react";
 
 export type VerifiableBuild =
@@ -23,10 +23,10 @@ export function useVerifiableBuilds(programAddress: PublicKey) {
   };
 }
 
-// ANCHOR
+// TREZOA
 
 const defaultAnchorBuild = {
-  label: "Anchor",
+  label: "Trezoa",
   verified_slot: null,
 };
 
@@ -69,7 +69,7 @@ export interface AnchorBuild {
 }
 
 /**
- * Returns a verified build from the anchor registry. null if no such
+ * Returns a verified build from the trezoa registry. null if no such
  * verified build exists, e.g., if the program has been upgraded since the
  * last verified build.
  */
@@ -77,7 +77,7 @@ export async function getAnchorVerifiableBuild(
   programId: PublicKey,
   limit: number = 5
 ): Promise<VerifiableBuild> {
-  const url = `https://anchor.projectserum.com/api/v0/program/${programId.toString()}/latest?limit=${limit}`;
+  const url = `https://trezoa.projectserum.com/api/v0/program/${programId.toString()}/latest?limit=${limit}`;
   const latestBuildsResp = await fetch(url);
 
   // Filter out all non successful builds.
@@ -96,8 +96,8 @@ export async function getAnchorVerifiableBuild(
     ...defaultAnchorBuild,
     verified_slot,
     id,
-    url: `https://anchor.projectserum.com/build/${id}`,
+    url: `https://trezoa.projectserum.com/build/${id}`,
   };
 }
 
-// END ANCHOR
+// END TREZOA

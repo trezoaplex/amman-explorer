@@ -22,7 +22,7 @@ export function NFTHeader({
         <ArtContent metadata={metadata} pubkey={address} data={data} />
       </div>
       <div className="col mb-3 ms-0.5 mt-3">
-        {<h6 className="header-pretitle ms-1">Metaplex NFT</h6>}
+        {<h6 className="header-pretitle ms-1">Trezoaplex NFT</h6>}
         <div className="d-flex align-items-center">
           <h2 className="header-title ms-1 align-items-center no-overflow-with-ellipsis">
             {metadata.data.name !== ""

@@ -1,4 +1,4 @@
-import { TransactionError } from "@solana/web3.js";
+import { TransactionError } from "@trezoa/web3.js";
 import { Cluster } from "providers/cluster";
 import { programLabel } from "utils/tx";
 import { getTransactionInstructionError } from "utils/program-err";
@@ -99,7 +99,7 @@ export function prettyProgramLogs(
   });
 
   // If the instruction's simulation returned an error without any logs then add an empty log entry for Runtime error
-  // For example BpfUpgradableLoader fails without returning any logs for Upgrade instruction with buffer that doesn't exist
+  // For exatple BpfUpgradableLoader fails without returning any logs for Upgrade instruction with buffer that doesn't exist
   if (prettyError && prettyLogs.length === 0) {
     prettyLogs.push({
       logs: [],

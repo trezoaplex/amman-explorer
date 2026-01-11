@@ -15,7 +15,7 @@ import {
   RelayReply,
   AmmanVersion,
   AddressLabelsResult,
-} from "@metaplex-foundation/amman-client";
+} from "@trezoaplex-foundation/amman-client";
 import EventEmitter from "events";
 import io, { Socket } from "socket.io-client";
 import { logDebug, logError } from "./log";

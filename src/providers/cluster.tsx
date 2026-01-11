@@ -4,12 +4,12 @@ import {
   Connection,
   EpochInfo,
   EpochSchedule,
-} from "@solana/web3.js";
+} from "@trezoa/web3.js";
 import { useQuery } from "../utils/url";
 import { useHistory, useLocation } from "react-router-dom";
 import { reportError } from "utils/sentry";
 import { localStorageIsAvailable } from "utils";
-import { LOCALHOST } from "@metaplex-foundation/amman-client";
+import { LOCALHOST } from "@trezoaplex-foundation/amman-client";
 
 export enum ClusterStatus {
   Connected,

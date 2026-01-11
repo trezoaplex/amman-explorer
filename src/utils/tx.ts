@@ -16,10 +16,10 @@ import {
   ParsedInstruction,
   Secp256k1Program,
   Ed25519Program,
-} from "@solana/web3.js";
+} from "@trezoa/web3.js";
 import { Cluster } from "providers/cluster";
 import { SerumMarketRegistry } from "serumMarketRegistry";
-import { TokenInfoMap } from "@solana/spl-token-registry";
+import { TokenInfoMap } from "@trezoa/tpl-token-registry";
 
 export type ProgramName =
   typeof PROGRAM_NAME_BY_ID[keyof typeof PROGRAM_NAME_BY_ID];
@@ -52,7 +52,7 @@ export enum PROGRAM_NAMES {
   // other
   ACUMEN = "Acumen Program",
   BONFIDA_POOL = "Bonfida Pool Program",
-  BREAK_SOLANA = "Break Solana Program",
+  BREAK_SOLANA = "Break Trezoa Program",
   MANGO_GOVERNANCE = "Mango Governance Program",
   MANGO_ICO = "Mango ICO Program",
   MANGO_1 = "Mango Program v1",
@@ -60,7 +60,7 @@ export enum PROGRAM_NAMES {
   MANGO_3 = "Mango Program v3",
   MARINADE = "Marinade Staking Program",
   MERCURIAL = "Mercurial Stable Swap Program",
-  METAPLEX = "Metaplex Program",
+  METAPLEX = "Trezoaplex Program",
   NFT_AUCTION = "NFT Auction Program",
   NFT_CANDY_MACHINE = "NFT Candy Machine Program",
   ORCA_SWAP_1 = "Orca Swap Program v1",
@@ -85,7 +85,7 @@ export enum PROGRAM_NAMES {
   SERUM_3 = "Serum Dex Program v3",
   SERUM_SWAP = "Serum Swap Program",
   SOLEND = "Solend Program",
-  SOLIDO = "Lido for Solana Program",
+  SOLIDO = "Lido for Trezoa Program",
   STEP_SWAP = "Step Finance Swap Program",
   SWITCHBOARD = "Switchboard Oracle Program",
   WORMHOLE = "Wormhole",

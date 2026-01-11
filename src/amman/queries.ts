@@ -3,7 +3,7 @@ import {
   BlockSignatures,
   Connection,
   TransactionSignature,
-} from "@solana/web3.js";
+} from "@trezoa/web3.js";
 import { strict as assert } from "assert";
 import bs58 from "bs58";
 import { LOCALHOST } from "./consts";

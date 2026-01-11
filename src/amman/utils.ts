@@ -1,5 +1,5 @@
-import { LOCALHOST } from "@metaplex-foundation/amman-client";
-import { Connection } from "@solana/web3.js";
+import { LOCALHOST } from "@trezoaplex-foundation/amman-client";
+import { Connection } from "@trezoa/web3.js";
 import { inspect } from "util";
 
 export function dump(x: any) {
