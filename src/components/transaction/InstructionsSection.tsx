@@ -177,9 +177,9 @@ function renderInstructionCard({
         return <SystemDetailsCard {...props} />;
       case "stake":
         return <StakeDetailsCard {...props} />;
-      case "spl-memo":
+      case "tpl-memo":
         return <MemoDetailsCard {...props} />;
-      case "spl-associated-token-account":
+      case "tpl-associated-token-account":
         return <AssociatedTokenDetailsCard {...props} />;
       case "vote":
         return <VoteDetailsCard {...props} />;

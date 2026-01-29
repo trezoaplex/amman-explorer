@@ -5,7 +5,7 @@ import {
   NameRegistryState,
   getFilteredProgramAccounts,
   NAME_PROGRAM_ID,
-} from "@bonfida/spl-name-service";
+} from "@bonfida/tpl-name-service";
 import BN from "bn.js";
 import { useState, useEffect } from "react";
 import { Cluster, useCluster } from "providers/cluster";
@@ -80,7 +80,7 @@ export async function performReverseLookup(
       }
       const nameLength = new BN(name!.data.slice(0, 4), "le").toNumber();
       return {
-        name: name.data.slice(4, 4 + nameLength).toString() + ".sol",
+        name: name.data.slice(4, 4 + nameLength).toString() + ".trz",
         address: name.owner,
         class: name.class,
       };

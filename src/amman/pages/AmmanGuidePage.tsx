@@ -169,9 +169,9 @@ function Usage() {
 
 function APIUsage() {
   const ammanConfigUrl =
-    "https://github.com/metaplex-foundation/amman#sample-validatorrelaystorage-config";
+    "https://github.com/trezoaplex-foundation/amman#sample-validatorrelaystorage-config";
   const ammanAddrUrl =
-    "https://metaplex-foundation.github.io/amman/docs/classes/AddressLabels.html";
+    "https://trezoaplex-foundation.github.io/amman/docs/classes/AddressLabels.html";
 
   const codeStep = (title: string, code: string | null, className = "") => {
     const codeCell =
@@ -231,7 +231,7 @@ function APIUsage() {
         {codeStep("4 Initialize Amman", null, "text-primary")}
         {linkStep(
           "4.a Read up on Amman.init",
-          "https://metaplex-foundation.github.io/amman/docs/classes/Amman.html#instance"
+          "https://trezoaplex-foundation.github.io/amman/docs/classes/Amman.html#instance"
         )}
         {codeStep(
           "4.b Initalize an Amman Instance (pass options when desired)",
@@ -244,7 +244,7 @@ function APIUsage() {
         )}
         {linkStep(
           "5.b Read up on amman.airdrop",
-          "https://metaplex-foundation.github.io/amman/docs/classes/Amman.html#airdrop"
+          "https://trezoaplex-foundation.github.io/amman/docs/classes/Amman.html#airdrop"
         )}
         {codeStep(
           "5.c Create a web3.js Connection",
@@ -268,7 +268,7 @@ function APIUsage() {
         </tr>
         {linkStep(
           "6.b Send transactions via the payer transaction handler",
-          "https://metaplex-foundation.github.io/amman/docs/classes/Amman.html#payerTransactionHandler"
+          "https://trezoaplex-foundation.github.io/amman/docs/classes/Amman.html#payerTransactionHandler"
         )}
       </TableCardBody>
     </div>

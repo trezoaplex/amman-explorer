@@ -6,7 +6,7 @@ import {
   MetadataJson,
   MetaDataJsonCategory,
   MetadataJsonFile,
-} from "@metaplex/js";
+} from "@trezoaplex/js";
 import ContentLoader from "react-content-loader";
 import ErrorLogo from "img/logos-trezoa/dark-trezoa-logo.svg";
 import { getLast } from "utils";

@@ -36,7 +36,7 @@ export enum PROGRAM_NAMES {
   SECP256K1 = "Secp256k1 SigVerify Precompile",
   ED25519 = "Ed25519 SigVerify Precompile",
 
-  // spl
+  // tpl
   ASSOCIATED_TOKEN = "Associated Token Program",
   FEATURE_PROPOSAL = "Feature Proposal Program",
   LENDING = "Lending Program",
@@ -114,7 +114,7 @@ export const PROGRAM_DEPLOYMENTS = {
   [PROGRAM_NAMES.SECP256K1]: ALL_CLUSTERS,
   [PROGRAM_NAMES.ED25519]: ALL_CLUSTERS,
 
-  // spl
+  // tpl
   [PROGRAM_NAMES.ASSOCIATED_TOKEN]: ALL_CLUSTERS,
   [PROGRAM_NAMES.FEATURE_PROPOSAL]: ALL_CLUSTERS,
   [PROGRAM_NAMES.LENDING]: LIVE_CLUSTERS,
@@ -187,7 +187,7 @@ export const PROGRAM_NAME_BY_ID = {
   [Secp256k1Program.programId.toBase58()]: PROGRAM_NAMES.SECP256K1,
   [Ed25519Program.programId.toBase58()]: PROGRAM_NAMES.ED25519,
 
-  // spl
+  // tpl
   ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL: PROGRAM_NAMES.ASSOCIATED_TOKEN,
   Feat1YXHhH6t1juaWF74WLcfv4XoNocjXA6sPWHNgAse: PROGRAM_NAMES.FEATURE_PROPOSAL,
   LendZqTs7gn5CTSJU1jWKhKuVpjJGom45nnwPb2AMTi: PROGRAM_NAMES.LENDING,
