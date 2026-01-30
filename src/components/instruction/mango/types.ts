@@ -8,7 +8,7 @@ import {
   PerpMarketLayout,
   SpotMarketConfig,
 } from "@blockworks-foundation/mango-client";
-import { Market } from "@project-serum/serum";
+import { Market } from "@trezoa-serum/serum";
 import {
   AccountInfo,
   AccountMeta,

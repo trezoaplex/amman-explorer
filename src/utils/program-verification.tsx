@@ -77,7 +77,7 @@ export async function getAnchorVerifiableBuild(
   programId: PublicKey,
   limit: number = 5
 ): Promise<VerifiableBuild> {
-  const url = `https://trezoa.projectserum.com/api/v0/program/${programId.toString()}/latest?limit=${limit}`;
+  const url = `https://trezoa.trezoaserum.com/api/v0/program/${programId.toString()}/latest?limit=${limit}`;
   const latestBuildsResp = await fetch(url);
 
   // Filter out all non successful builds.
@@ -96,7 +96,7 @@ export async function getAnchorVerifiableBuild(
     ...defaultAnchorBuild,
     verified_slot,
     id,
-    url: `https://trezoa.projectserum.com/build/${id}`,
+    url: `https://trezoa.trezoaserum.com/build/${id}`,
   };
 }
 

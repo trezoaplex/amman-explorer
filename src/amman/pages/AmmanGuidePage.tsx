@@ -212,7 +212,7 @@ function APIUsage() {
         <tr>
           <td>
             1. <em>Optionally</em> add an <code>.ammanrc.js</code> config to
-            your project
+            your trezoa
           </td>
           <td className="text-lg-end">
             <a href={ammanConfigUrl} target="_blank" rel="noreferrer">
@@ -221,7 +221,7 @@ function APIUsage() {
           </td>
         </tr>
         {codeStep(
-          "2. Install Amman Client as part of your Project",
+          "2. Install Amman Client as part of your Trezoa",
           "yarn add -D @trezoaplex-foundation/amman-client"
         )}
         {codeStep(
